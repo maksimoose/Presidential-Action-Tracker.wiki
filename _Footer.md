@@ -1,0 +1,1 @@
+This is to find out what a footer is
